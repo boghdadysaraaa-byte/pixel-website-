@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --color-ink: #0a0a0b;
+  --color-ink-soft: #141416;
+  --color-ink-line: #232326;
+  --color-paper: #f4f3ee;
+  --color-muted: #9a9aa1;
+  --color-accent: #f5c518;
+  --color-accent-2: #ff5a2e;
+}
+
+@theme inline {
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+  --color-ink-line: var(--color-ink-line);
+  --color-paper: var(--color-paper);
+  --color-muted: var(--color-muted);
+  --color-accent: var(--color-accent);
+  --color-accent-2: var(--color-accent-2);
+  --font-sans: var(--font-cairo);
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.text-gradient-accent {
+  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.film-grid {
+  background-image: repeating-linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--color-paper) 6%, transparent) 0,
+    color-mix(in srgb, var(--color-paper) 6%, transparent) 1px,
+    transparent 1px,
+    transparent 64px
+  );
+}
